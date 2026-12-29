@@ -1,393 +1,375 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" dir="ltr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Collectez plus facilement des avis Google et aidez vos clients à choisir votre entreprise artisanale.">
-  <meta name="theme-color" content="#f8f9fa">
-  <title>Google Avis Pro - Pour artisans locaux</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #f8f9fa;
-      --fg: #1e293b;
-      --accent: #059669;
-      --accent-dark: #047857;
-      --accent-light: #d1fae5;
-      --card: #ffffff;
-      --muted: #64748b;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      margin: 0;
-      min-height: 100vh;
-    }
-
-    .text-accent {
-      color: var(--accent);
-    }
-
-    .bg-accent {
-      background-color: var(--accent);
-    }
-
-    .bg-accent-light {
-      background-color: var(--accent-light);
-    }
-
-    .border-accent {
-      border-color: var(--accent);
-    }
-
-    .btn-accent {
-      background: var(--accent);
-      color: white;
-      padding: 12px 24px;
-      border-radius: 6px;
-      font-weight: 600;
-      border: none;
-      cursor: pointer;
-      transition: opacity 0.2s;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .btn-accent:hover {
-      opacity: 0.9;
-    }
-
-    .btn-accent:focus-visible {
-      outline: 2px solid var(--accent-dark);
-      outline-offset: 2px;
-    }
-
-    .card {
-      background: var(--card);
-      border-radius: 12px;
-      padding: 24px;
-      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
-    }
-
-    .nav-link {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 0.875rem;
-      transition: color 0.2s;
-    }
-
-    .nav-link:hover {
-      color: var(--fg);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-    }
-
-    .feature-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 16px;
-    }
-
-    .stat-number {
-      font-size: 2.5rem;
-      font-weight: 700;
-      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    @media (max-width: 640px) {
-      .stat-number {
-        font-size: 1.75rem;
-      }
-
-      .nav-links {
-        gap: 0.65rem;
-      }
-
-      .nav-link {
-        font-size: 0.75rem;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Google Avis Pro - Aidez les artisans locaux à obtenir plus de clients grâce aux   avis Google authentiques. Essai gratuit 14 jours.">
+<meta name="keywords" content="avis google, artisans, locaux, plombier, electricien, jardinier, collecte avis,   reputation en ligne">
+<meta name="author" content="Google Avis Pro">
+<!-- Open Graph / Twitter -->
+<meta property="og:title" content="Google Avis Pro - Plus d'appels clients grâce aux avis Google">
+<meta property="og:description" content="88% des consommateurs lisent les avis avant de choisir un artisan. Optimisez votre réputation locale.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1460366211262-ebb4fde3e6c2?w=1200&amp;h=630&amp;fit=crop">
+<meta property="og:url" content="https://googleavispro.fr">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Google Avis Pro - Plus d'appels clients grâce aux avis Google">
+<meta name="twitter:description" content="88% des consommateurs lisent les avis avant de choisir un artisan.">
+<script src="https://cdn.tailwindcss.com">
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>       :root {         --bg: #f8f9fa;         --fg: #1e293b;         --accent: #059669;         --accent-light: #d1fae5;         --card: #ffffff;         --muted: #64748b;         --success: #10b981;         --warning: #f59e0b;       }        * {         box-sizing: border-box;       }        body {         font-family: 'Inter', sans-serif;         background: var(--bg);         color: var(--fg);         margin: 0;         min-height: 100vh;       }        a:focus-visible, button:focus-visible, input:focus-visible {         outline: 2px solid var(--accent);         outline-offset: 2px;       }        .skip-link {         position: absolute;         left: -999px;         top: auto;         width: 1px;         height: 1px;         overflow: hidden;         transition: left 0.3s, top 0.3s, width 0.3s, height 0.3s;       }       .skip-link:focus {         left: 0;         top: 0;         width: auto;         height: auto;         padding: 8px;         background: var(--accent);         color: white;         z-index: 100;       }        .btn-accent {         background: var(--accent);         color: white;         padding: 12px 24px;         border-radius: 6px;         font-weight: 600;         border: none;         cursor: pointer;         transition: all 0.2s ease;         text-decoration: none;         display: inline-flex;         align-items: center;         gap: 8px;       }       .btn-accent:hover {         opacity: 0.9;         transform: translateY(-1px);         box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);       }       .btn-accent:focus-visible {         outline: 2px solid #047857;         outline-offset: 2px;       }       .btn-accent:disabled {         opacity: 0.6;         cursor: not-allowed;         transform: none;       }        .btn-accent-secondary {         background: transparent;         color: var(--accent);         padding: 12px 24px;         border-radius: 6px;         font-weight: 600;         border: 2px solid var(--accent);         cursor: pointer;         transition: all 0.2s ease;         text-decoration: none;         display: inline-flex;         align-items: center;         gap: 8px;       }       .btn-accent-secondary:hover {         background: var(--accent-light);         border-color: #04766b;       }        .card {         background: var(--card);         border-radius: 12px;         padding: 24px;         box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1), 0 1px 2px 0 rgba(0,0,0,0.06);         transition: transform 0.2s ease, box-shadow 0.2s ease;       }       .card:hover {         transform: translateY(-2px);         box-shadow: 0 4px 20px rgba(0,0,0,0.08);       }        .nav-link {         color: var(--muted);         text-decoration: none;         font-size: 0.875rem;         transition: color 0.2s ease;         position: relative;       }       .nav-link::after {         content: '';         position: absolute;         bottom: -4px;         left: 0;         width: 0;         height: 2px;         background: var(--accent);         transition: width 0.2s ease;       }       .nav-link:hover {         color: var(--fg);       }       .nav-link:hover::after {         width: 100%;       }        .feature-icon {         width: 48px;         height: 48px;         border-radius: 10px;         display: flex;         align-items: center;         justify-content: center;         margin: 0 auto 16px;       }        .stat-number {         font-size: 2.5rem;         font-weight: 700;         background: linear-gradient(135deg, var(--accent), #047857);         -webkit-background-clip: text;         -webkit-text-fill-color: transparent;         background-clip: text;       }        @media (max-width: 640px) {         .stat-number {           font-size: 1.75rem;         }       }        @media (prefers-reduced-motion: reduce) {         *,         *::before,         *::after {           animation-duration: 0.01ms !important;           transition-duration: 0.01ms !important;         }       }        .badge {         display: inline-block;         padding: 4px 8px;         border-radius: 4px;         font-size: 0.75rem;         font-weight: 600;         text-transform: uppercase;         letter-spacing: 0.05em;       }        .avatar {         width: 40px;         height: 40px;         border-radius: 50%;         object-fit: cover;         border: 3px solid white;       }        .form-input {         width: 100%;         padding: 12px 16px;         border: 2px solid #e2e8f0;         border-radius: 6px;         font-family: inherit;         font-size: 1rem;         transition: border-color 0.2s, box-shadow 0.2s;       }       .form-input:focus {         outline: none;         border-color: var(--accent);         box-shadow: 0 0 0 4px var(--accent-light);       }       .form-input::placeholder {         color: #94a3b8;       }        @media (prefers-reduced-motion: reduce) {         .btn-accent:hover {           transform: none;         }         .card:hover {           transform: none;         }       }     </style>
+<style>
+  .text-accent { color: var(--accent); }
+  .bg-accent-light { background-color: var(--accent-light); }
+  .border-accent { border-color: var(--accent); }
+  .nav-links { display: flex; align-items: center; gap: 1rem; }
+  @media (max-width: 640px) {
+    .nav-links { gap: 0.65rem; }
+    .nav-links .nav-link { font-size: 0.75rem; }
+  }
+</style>
 </head>
-<body class="px-4 max-w-6xl mx-auto">
-  <nav class="mb-8" aria-label="Navigation principale">
-    <div class="flex justify-between items-center py-4 border-b border-gray-200">
-      <a href="#" class="text-xl font-bold text-accent">Google Avis Pro</a>
-      <div class="nav-links">
-        <a href="#comment-ca-marche" class="nav-link">Comment ça marche</a>
-        <a href="#temoignages" class="nav-link">Témoignages</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </div>
-    </div>
-  </nav>
+<body>
+<!-- Skip link for accessibility -->
+<a class="skip-link" href="#main-content">Sauter vers le contenu principal</a>
+<nav class="mb-8" aria-label="Page principale">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-center py-4 border-b border-gray-200">
+<a href="#" class="text-xl font-bold text-accent" aria-label="Retour à l'accueil">Google Avis Pro</a>
+<div class="nav-links">
+<a href="#comment-ca-marche" class="nav-link">Comment ça marche</a>
+<a href="#temoignages" class="nav-link">Témoignages</a>
+<a href="#contact" class="nav-link">Contact</a>
+</div>
+</div>
+</div>
+</nav>
+<main id="main-content" class="mb-12">
+<!-- Hero Section -->
+<section class="mb-12">
+<div class="max-w-7xl mx-auto">
+<div class="grid max-w-full lg:grid-cols-2 gap-8 items-center">
+<div>
+<span class="inline-block mb-3 px-3 py-1 rounded text-xs font-medium bg-accent-light text-accent">               Nouveau service disponible             </span>
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4">               Plus d'appels clients<br>               grâce aux avis Google             </h1>
+<p class="text-lg lg:text-xl text-gray-600 mb-6 max-w-xl">               88 % des consommateurs lisent les avis avant de choisir un artisan.               Mais collecter des avis demande du temps... que vous n'avez pas.             </p>
+<form id="contact-form" class="space-y-4">
+<div>
+<label for="email" class="sr-only">Adresse email</label>
+<input type="email" id="email" name="email" class="form-input" placeholder="votre@email.fr" required   aria-required="true">
+</div>
+<button type="submit" class="btn-accent">                 Obtenir mon devis gratuit                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+<path d="M5 12h14M12 5l7 7-7 7"/>
+</svg>
+</button>
+</form>
+</div>
+<div class="relative">
+<div class="absolute -top-2 -right-2 bg-green-100 rounded-full p-2">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
+<circle cx="12" cy="12" r="10"/>
+<polyline points="12 6 12 12 16 14"/>
+</svg>
+</div>
+<div class="relative z-10 card p-6 lg:p-8">
+<div class="feature-icon bg-accent-light" style="color: var(--accent);">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83a8 8 0 1 0 11.31 11.31l-2.83-2.83A8 8 0 0 0 12 2Z"/>
+<line x1="2" y1="12" x2="22" y2="12"/>
+<line x1="12" y1="2" x2="12" y2="22"/>
+</svg>
+</div>
+<h3 class="text-xl font-semibold mb-2">Perte d'appels évitée</h3>
+<p class="text-gray-500 text-sm">Chaque avis positif est une nouvelle opportunité de recevoir un appel de   client.</p>
+</div>
+<div class="mt-6 card p-6 lg:p-8">
+<div class="feature-icon bg-accent-light" style="color: var(--accent);">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="1" y="3" width="15" height="14"/>
+<line x1="16" y1="3" x2="16" y2="21"/>
+<line x1="8" y1="21"   x2="8" y2="27"/>
+<line x1="3" y1="7" x2="21" y2="7"/>
+</svg>
+</div>
+<h3 class="text-xl font-semibold mb-2">Gain de temps</h3>
+<p class="text-gray-500 text-sm">Automatisez la collecte d'avis et gagnez 5h/semaine.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How it works -->
+<section id="comment-ca-marche" class="mb-12">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-12">
+<span class="inline-block px-4 py-1.5 rounded text-xs font-medium bg-gray-100 mb-4">Comment ça marche</span>
+<h2 class="text-3xl font-bold">Simple comme bonjour</h2>
+</div>
+<div class="grid max-w-full sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="card p-6 text-center">
+<div class="feature-icon bg-gray-50" style="color: #64748b;">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+<circle cx="12" cy="12" r="10"/>
+<line x1="12" y1="16" x2="12" y2="12"/>
+<line x1="12" y1="8" x2="12.01" y2="8"/>
+</svg>
+</div>
+<h3 class="font-semibold mt-3">1. Configuration</h3>
+<p class="text-gray-500 text-sm mt-1">On copie-colle un petit code sur votre site ou on vous envoie un   lien.</p>
+</div>
+<div class="card p-6 text-center">
+<div class="feature-icon bg-gray-50" style="color: #64748b;">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+<polyline points="2 3 2 9 9 9"/>
+<rect x="9" y="9" width="13" height="13"/>
+<line x1="3" y1="21" x2="21" y2="21"/>
+<line x1="3" y1="13" x2="10" y2="13"/>
+</svg>
+</div>
+<h3 class="font-semibold mt-3">2. Demande automatique</h3>
+<p class="text-gray-500 text-sm mt-1">SMS ou email automatique après chaque intervention cliente.</p>
+</div>
+<div class="card p-6 text-center">
+<div class="feature-icon bg-gray-50" style="color: #64748b;">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+<circle cx="12" cy="12" r="10"/>
+<line x1="12" y1="8" x2="12.01" y2="8"/>
+<line x1="12" y1="16" x2="12.01" y2="16"/>
+</svg>
+</div>
+<h3 class="font-semibold mt-3">3. Réponse aux avis</h3>
+<p class="text-gray-500 text-sm mt-1">On vous rappelle les avis nouveaux/negatifs à répondre dans les   24h.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits -->
+<section class="mb-12" style="background: var(--card);">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-3 gap-6 py-12">
+<div>
+<div class="stat-number">88%</div>
+<p class="text-gray-500 mt-2">Des consommateurs lisent les avis</p>
+</div>
+<div>
+<div class="stat-number">35%</div>
+<p class="text-gray-500 mt-2">D'augmentation de confiance</p>
+</div>
+<div>
+<div class="stat-number">2x</div>
+<p class="text-gray-500 mt-2">Plus de calls avec avis positifs</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section id="temoignages" class="mb-12">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-12">
+<span class="inline-block px-4 py-1.5 rounded text-xs font-medium bg-gray-100 mb-4">Ce qu'en disent les   artisans</span>
+<h2 class="text-3xl font-bold">Témoignages</h2>
+</div>
+<div class="grid max-w-full lg:grid-cols-3 gap-6">
+<div class="card p-6">
+<p class="text-gray-600 mb-4">"En 2 semaines, j'ai eu 15 avis Google de plus. Mes clients me trouvent   maintenant facilement."</p>
+<div class="flex items-center gap-3">
+<img src="https://via.placeholder.com/40" alt="M. Dupont" class="avatar">
+<div>
+<p class="font-medium">M. Dupont</p>
+<p class="text-sm text-gray-500">Plombier à Lyon</p>
+</div>
+</div>
+</div>
+<div class="card p-6">
+<p class="text-gray-600 mb-4">"J'ai retrouvé 3 clients qui m'avaient oubliés. Le retour sur investissement   est immédiat."</p>
+<div class="flex items-center gap-3">
+<img src="https://via.placeholder.com/40" alt="Mme Martin" class="avatar">
+<div>
+<p class="font-medium">Mme Martin</p>
+<p class="text-sm text-gray-500">Électricienne à Bordeaux</p>
+</div>
+</div>
+</div>
+<div class="card p-6">
+<p class="text-gray-600 mb-4">"Gagnez 3h/semaine à ne plus chercher comment demander des avis."</p>
+<div class="flex items-center gap-3">
+<img src="https://via.placeholder.com/40" alt="M. Leroy" class="avatar">
+<div>
+<p class="font-medium">M. Leroy</p>
+<p class="text-sm text-gray-500">Jardinier à Nantes</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing -->
+<section class="mb-12" style="background: var(--card);">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-12">
+<span class="inline-block px-4 py-1.5 rounded text-xs font-medium bg-gray-100 mb-4">Forfaits</span>
+<h2 class="text-3xl font-bold">Choisissez votre forfait</h2>
+</div>
+<div class="grid max-w-full lg:grid-cols-3 gap-6">
+<div class="card p-8 border-t-4 border-accent">
+<h3 class="text-2xl font-bold mb-2">Starter</h3>
+<p class="text-4xl font-bold mb-1">0 € / mois</p>
+<p class="text-gray-500 mb-6">Idéal pour démarrer</p>
+<ul class="space-y-3 text-left text-gray-600 mb-8">
+<li>✅ Configuration de base</li>
+<li>✅ 5 demandes d'avis/mois</li>
+<li>✅ Email de notification</li>
+</ul>
+<a href="#contact" class="btn-accent w-full">Passer au forfait supérieur</a>
+</div>
+<div class="card p-8 border-t-4 border-accent bg-accent-light">
+<h3 class="text-2xl font-bold mb-2">Pro</h3>
+<p class="text-4xl font-bold mb-1">49 € / mois</p>
+<p class="text-gray-500 mb-6">Pour les artisans occupés</p>
+<ul class="space-y-3 text-left text-gray-600 mb-8">
+<li>✅ Configuration complète</li>
+<li>✅ 50 demandes d'avis/mois</li>
+<li>✅ Réponse aux avis négatifs incluse</li>
+<li>✅ Tableau de bord mensuel</li>
+</ul>
+<a href="#contact" class="btn-accent w-full">S'abonner maintenant</a>
+</div>
+<div class="card p-8 border-t-4 border-accent">
+<h3 class="text-2xl font-bold mb-2">Entreprise</h3>
+<p class="text-4xl font-bold mb-1">99 € / mois</p>
+<p class="text-gray-500 mb-6">Pour les grandes structures</p>
+<ul class="space-y-3 text-left text-gray-600 mb-8">
+<li>✅ Tout compris</li>
+<li>✅ Nombre illimité d'avis</li>
+<li>✅ Intégration CRM</li>
+<li>✅ Support dédié</li>
+</ul>
+<a href="#contact" class="btn-accent w-full">Discuter avec nous</a>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA -->
+<section id="contact" class="mb-12">
+<div class="max-w-2xl mx-auto text-center py-20" style="background: linear-gradient(135deg, var(--accent),   #047857); color: white;">
+<h2 class="text-3xl font-bold mb-4">Prêt à avoir plus de clients ?</h2>
+<p class="text-lg mb-8 max-w-2xl mx-auto">Rejoignez les 200+ artisans qui utilisent déjà notre système. Essai   gratuit de 14 jours - aucune carte bancaire requise.</p>
+<form id="cta-form" class="max-w-md mx-auto space-y-4">
+<div>
+<label for="fullname" class="sr-only">Votre nom</label>
+<input type="text" id="fullname" name="fullname" class="form-input" placeholder="Votre nom" required   aria-required="true">
+</div>
+<div>
+<label for="email2" class="sr-only">Votre email</label>
+<input type="email" id="email2" name="email2" class="form-input" placeholder="votre@email.fr" required   aria-required="true">
+</div>
+<button type="submit" class="btn-accent text-lg px-8 py-3 w-full">Prendre un rendez-vous gratuit</button>
+</form>
+</div>
+</section>
+<!-- Footer -->
+<footer class="mt-12 pt-8 border-t border-gray-200">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
+<div>
+<p class="font-bold text-accent mb-4">Google Avis Pro</p>
+<p class="text-gray-500 text-sm">Aidez les artisans à obtenir plus de clients grâce aux avis Google.</p>
+</div>
+<div>
+<h4 class="font-semibold mb-3">Produit</h4>
+<ul class="space-y-2 text-sm">
+<li>
+<a href="#comment-ca-marche" class="nav-link">Comment ça marche</a>
+</li>
+<li>
+<a href="#temoignages" class="nav-link">Témoignages</a>
+</li>
+<li>
+<a href="#contact" class="nav-link">Contact</a>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-3">Ressources</h4>
+<ul class="space-y-2 text-sm">
+<li>
+<a href="#" class="nav-link">Blog</a>
+</li>
+<li>
+<a href="#" class="nav-link">Webinaires</a>
+</li>
+<li>
+<a href="#" class="nav-link">Guides</a>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-3">Contact</h4>
+<ul class="space-y-2 text-sm">
+<li>
+<a href="mailto:hassaryassir79@gmail.com" class="nav-link">hassaryassir79@gmail.com</a>
+</li>
+<li>
+<a href="tel:0662923382" class="nav-link">06 62 92 33 82</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="pt-4 flex flex-col md:flex-row justify-between items-center border-t border-gray-100">
+<p class="text-sm text-gray-500">2026 Google Avis Pro. Tous droits réservés.</p>
+<div class="flex gap-4 mt-2 md:mt-0">
+<a href="#" class="nav-link hover:text-accent transition">Twitter</a>
+<a href="#" class="nav-link hover:text-accent transition">LinkedIn</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('form').forEach((form) => {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const values = new FormData(form);
+      const name = values.get('fullname') || '';
+      const email = values.get('email') || values.get('email2') || '';
+      const subject = name ? `Demande de rendez-vous - ${name}` : 'Demande de devis';
+      const body = `Bonjour,\n\nNom : ${name}\nEmail : ${email}\n\nJe souhaite être recontacté(e).`;
+      window.location.href = `mailto:hassaryassir79@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  });
 
-  <main>
-    <section class="mb-12">
-      <div class="grid max-w-full lg:grid-cols-2 gap-8 items-center">
-        <div>
-          <span class="inline-block mb-3 px-3 py-1 rounded text-xs font-medium bg-accent-light text-accent">
-            Nouveau service disponible
-          </span>
-          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4">
-            Plus d'appels clients<br>
-            grâce aux avis Google
-          </h1>
-          <p class="text-lg lg:text-xl text-gray-600 mb-6 max-w-xl">
-            88 % des consommateurs lisent les avis avant de choisir un artisan.
-            Mais collecter des avis demande du temps... que vous n'avez pas.
-          </p>
-          <a href="#contact" class="btn-accent">
-            Obtenir mon devis gratuit
-            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M5 12h14M12 5l7 7-7 7"/>
-            </svg>
-          </a>
-        </div>
-        <div class="relative">
-          <div class="absolute -top-2 -right-2 bg-green-100 rounded-full p-2" aria-hidden="true">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5">
-              <circle cx="12" cy="12" r="10"/>
-              <polyline points="12 6 12 12 16 14"/>
-            </svg>
-          </div>
-          <div class="relative z-10 card p-6 lg:p-8">
-            <div class="feature-icon bg-accent-light text-accent" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83a8 8 0 1 0 11.31 11.31l-2.83-2.83A8 8 0 0 0 12 2Z"/>
-                <line x1="2" y1="12" x2="22" y2="12"/>
-                <line x1="12" y1="2" x2="12" y2="22"/>
-              </svg>
-            </div>
-            <h2 class="text-xl font-semibold mb-2">Perte d'appels évitée</h2>
-            <p class="text-gray-500 text-sm">Chaque avis positif est une nouvelle opportunité de recevoir un appel de client.</p>
-          </div>
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    const href = link.getAttribute('href');
+    if (href === '#') return;
+    const target = document.getElementById(href.slice(1));
+    if (!target) return;
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
 
-          <div class="mt-6 card p-6 lg:p-8">
-            <div class="feature-icon bg-accent-light text-accent" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <rect x="2" y="4" width="20" height="15" rx="2"/>
-                <line x1="8" y1="23" x2="16" y2="23"/>
-                <line x1="12" y1="19" x2="12" y2="23"/>
-              </svg>
-            </div>
-            <h2 class="text-xl font-semibold mb-2">Gain de temps</h2>
-            <p class="text-gray-500 text-sm">Automatisez la collecte d'avis et gagnez du temps chaque semaine.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
 
-    <section id="comment-ca-marche" class="mb-12">
-      <div class="text-center mb-12">
-        <span class="inline-block px-4 py-1.5 rounded text-xs font-medium bg-gray-100 mb-4">Comment ça marche</span>
-        <h2 class="text-3xl font-bold">Simple comme bonjour</h2>
-      </div>
-      <div class="grid max-w-full sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <article class="card p-6 text-center">
-          <div class="feature-icon bg-gray-50 text-gray-500" aria-hidden="true">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="12" cy="12" r="10"/>
-              <line x1="12" y1="16" x2="12" y2="12"/>
-              <line x1="12" y1="8" x2="12.01" y2="8"/>
-            </svg>
-          </div>
-          <h3 class="font-semibold mt-3">1. Configuration</h3>
-          <p class="text-gray-500 text-sm mt-1">On installe un petit code sur votre site ou on vous envoie un lien.</p>
-        </article>
-        <article class="card p-6 text-center">
-          <div class="feature-icon bg-gray-50 text-gray-500" aria-hidden="true">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <polyline points="2 3 2 9 9 9"/>
-              <rect x="9" y="9" width="13" height="13"/>
-              <line x1="3" y1="21" x2="21" y2="21"/>
-              <line x1="3" y1="13" x2="10" y2="13"/>
-            </svg>
-          </div>
-          <h3 class="font-semibold mt-3">2. Demande automatique</h3>
-          <p class="text-gray-500 text-sm mt-1">Un SMS ou un email est envoyé après chaque intervention.</p>
-        </article>
-        <article class="card p-6 text-center">
-          <div class="feature-icon bg-gray-50 text-gray-500" aria-hidden="true">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="12" cy="12" r="10"/>
-              <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
-              <line x1="9" y1="9" x2="9.01" y2="9"/>
-              <line x1="15" y1="9" x2="15.01" y2="9"/>
-            </svg>
-          </div>
-          <h3 class="font-semibold mt-3">3. Suivi des avis</h3>
-          <p class="text-gray-500 text-sm mt-1">Vous êtes informé des nouveaux avis pour pouvoir y répondre rapidement.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="mb-12 bg-white" aria-label="Quelques chiffres">
-      <div class="grid md:grid-cols-3 gap-6 py-12">
-        <div>
-          <div class="stat-number">88%</div>
-          <p class="text-gray-500 mt-2">Des consommateurs lisent les avis</p>
-        </div>
-        <div>
-          <div class="stat-number">35%</div>
-          <p class="text-gray-500 mt-2">D'augmentation de confiance</p>
-        </div>
-        <div>
-          <div class="stat-number">2x</div>
-          <p class="text-gray-500 mt-2">Plus de contacts avec des avis positifs</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="temoignages" class="mb-12">
-      <div class="text-center mb-12">
-        <span class="inline-block px-4 py-1.5 rounded text-xs font-medium bg-gray-100 mb-4">Ce qu'en disent les artisans</span>
-        <h2 class="text-3xl font-bold">Témoignages</h2>
-      </div>
-      <div class="grid max-w-full lg:grid-cols-3 gap-6">
-        <article class="card p-6">
-          <p class="text-gray-600 mb-4">"En 2 semaines, j'ai eu 15 avis Google de plus. Mes clients me trouvent maintenant facilement."</p>
-          <div class="flex items-center gap-3">
-            <div class="w-8 h-8 rounded-full bg-accent-light text-accent flex items-center justify-center font-semibold" aria-hidden="true">D</div>
-            <div>
-              <p class="font-medium">M. Dupont</p>
-              <p class="text-sm text-gray-500">Plombier à Lyon</p>
-            </div>
-          </div>
-        </article>
-        <article class="card p-6">
-          <p class="text-gray-600 mb-4">"J'ai retrouvé 3 clients qui m'avaient oubliée. Le retour sur investissement est immédiat."</p>
-          <div class="flex items-center gap-3">
-            <div class="w-8 h-8 rounded-full bg-accent-light text-accent flex items-center justify-center font-semibold" aria-hidden="true">M</div>
-            <div>
-              <p class="font-medium">Mme Martin</p>
-              <p class="text-sm text-gray-500">Électricienne à Bordeaux</p>
-            </div>
-          </div>
-        </article>
-        <article class="card p-6">
-          <p class="text-gray-600 mb-4">"Je gagne du temps et je n'oublie plus de demander des avis après mes interventions."</p>
-          <div class="flex items-center gap-3">
-            <div class="w-8 h-8 rounded-full bg-accent-light text-accent flex items-center justify-center font-semibold" aria-hidden="true">L</div>
-            <div>
-              <p class="font-medium">M. Leroy</p>
-              <p class="text-sm text-gray-500">Jardinier à Nantes</p>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="mb-12 bg-white">
-      <div class="text-center mb-12">
-        <span class="inline-block px-4 py-1.5 rounded text-xs font-medium bg-gray-100 mb-4">Forfaits</span>
-        <h2 class="text-3xl font-bold">Choisissez votre forfait</h2>
-      </div>
-      <div class="grid max-w-full lg:grid-cols-3 gap-6">
-        <article class="card p-8 border-t-4 border-accent">
-          <h3 class="text-2xl font-bold mb-2">Starter</h3>
-          <p class="text-4xl font-bold mb-1">0 € / mois</p>
-          <p class="text-gray-500 mb-6">Idéal pour démarrer</p>
-          <ul class="space-y-3 text-left text-gray-600 mb-8">
-            <li>Configuration de base</li>
-            <li>5 demandes d'avis par mois</li>
-            <li>Email de notification</li>
-          </ul>
-          <a href="#contact" class="btn-accent w-full">Découvrir le forfait</a>
-        </article>
-        <article class="card p-8 border-t-4 border-accent bg-accent-light">
-          <h3 class="text-2xl font-bold mb-2">Pro</h3>
-          <p class="text-4xl font-bold mb-1">49 € / mois</p>
-          <p class="text-gray-500 mb-6">Pour les artisans occupés</p>
-          <ul class="space-y-3 text-left text-gray-600 mb-8">
-            <li>Configuration complète</li>
-            <li>50 demandes d'avis par mois</li>
-            <li>Alertes pour les avis négatifs</li>
-            <li>Tableau de bord mensuel</li>
-          </ul>
-          <a href="#contact" class="btn-accent w-full">Choisir le forfait Pro</a>
-        </article>
-        <article class="card p-8 border-t-4 border-accent">
-          <h3 class="text-2xl font-bold mb-2">Entreprise</h3>
-          <p class="text-4xl font-bold mb-1">99 € / mois</p>
-          <p class="text-gray-500 mb-6">Pour les grandes structures</p>
-          <ul class="space-y-3 text-left text-gray-600 mb-8">
-            <li>Toutes les fonctionnalités Pro</li>
-            <li>Demandes d'avis illimitées</li>
-            <li>Intégration CRM</li>
-            <li>Support dédié</li>
-          </ul>
-          <a href="#contact" class="btn-accent w-full">Nous contacter</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="mb-12">
-      <div class="max-w-2xl mx-auto text-center py-20 px-6 rounded-xl" style="background: linear-gradient(135deg, var(--accent), var(--accent-dark)); color: white;">
-        <h2 class="text-3xl font-bold mb-4">Prêt à avoir plus de clients ?</h2>
-        <p class="text-lg mb-8">Rejoignez les artisans qui développent leur activité grâce aux avis clients.</p>
-        <a href="mailto:contact@googleavispro.fr?subject=Demande%20de%20rendez-vous" class="btn-accent text-lg px-8 py-3" style="background: white; color: var(--accent-dark);">
-          Demander un rendez-vous gratuit
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="mt-12 pt-8 border-t border-gray-200">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
-      <div>
-        <p class="font-bold text-accent mb-4">Google Avis Pro</p>
-        <p class="text-gray-500 text-sm">Aidez les artisans à obtenir plus de clients grâce aux avis Google.</p>
-      </div>
-      <div>
-        <h2 class="font-semibold mb-3">Produit</h2>
-        <ul class="space-y-2 text-sm">
-          <li><a href="#comment-ca-marche" class="nav-link">Comment ça marche</a></li>
-          <li><a href="#temoignages" class="nav-link">Témoignages</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2 class="font-semibold mb-3">Ressources</h2>
-        <ul class="space-y-2 text-sm">
-          <li><a href="#comment-ca-marche" class="nav-link">Notre méthode</a></li>
-          <li><a href="#temoignages" class="nav-link">Conseils d'artisans</a></li>
-          <li><a href="#contact" class="nav-link">Nous contacter</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2 class="font-semibold mb-3">Contact</h2>
-        <ul class="space-y-2 text-sm">
-          <li><a href="mailto:contact@googleavispro.fr" class="nav-link">contact@googleavispro.fr</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="pt-4 flex flex-col md:flex-row justify-between items-center border-t border-gray-100">
-      <p class="text-sm text-gray-500">© 2026 Google Avis Pro. Tous droits réservés.</p>
-      <a href="mailto:contact@googleavispro.fr" class="nav-link mt-2 md:mt-0">Nous contacter</a>
-    </div>
-  </footer>
+  document.querySelectorAll('.card, .stat').forEach((element) => {
+    element.style.opacity = '0';
+    element.style.transform = 'translateY(20px)';
+    element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    observer.observe(element);
+  });
+});
+</script>
 </body>
 </html>
